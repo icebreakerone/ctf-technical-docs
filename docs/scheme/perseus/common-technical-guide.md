@@ -11,6 +11,13 @@ Icebreaker One has published demonstration energy data provider (EDP) and carbon
 [https://github.com/icebreakerone/perseus-demo-energy](https://github.com/icebreakerone/perseus-demo-energy)
 [https://github.com/icebreakerone/perseus-demo-cap](https://github.com/icebreakerone/perseus-demo-cap)
 
+## Agentic coding example
+Icebreaker One has published the prompts and output of an agentic coding session using Claude Code to develop and deploy a basic compliant Perseus-ready CAP implementation in Node.js. Our intention is for the prompts, code and README there to be self-describing. Please use the GitHub Issues feature on the repository if you have any questions or encounter problems.
+
+[https://github.com/icebreakerone/perseus-ready-agent-demo](https://github.com/icebreakerone/perseus-ready-agent-demo)
+
+The deployed app from this session is available at [https://perseusready.sandbox.demo.ib1.org/](https://perseusready.sandbox.demo.ib1.org/)
+
 ## Generate certificates
 
 When your organization completes the Core Trust Framework agreement (see [Legal](legal-and-operational.md)) IB1 will review the information provided and create an organization record in the Sandbox and Production member portals within two working days, then invite your administrative contacts to create user accounts on them.
