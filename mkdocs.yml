@@ -1,6 +1,6 @@
 site_name: Core Trust Framework Documentation
 site_url: https://docs.core.trust.ib1.org
-repo_url: https://github.com/icebreakerone/crf-technical-docs
+repo_url: https://github.com/icebreakerone/ctf-technical-docs
 nav:
   - 'Introduction': 'index.md'
   - 'Schemes':
